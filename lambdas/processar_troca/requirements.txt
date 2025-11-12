@@ -1,0 +1,2 @@
+# Lambda 2 não precisa de dependências externas
+# Usa apenas bibliotecas padrão do Python (json, datetime)
